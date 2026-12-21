@@ -1,9 +1,10 @@
-EX-02  ORM Web Application
-AIM
+### EX-02  ORM Web Application
+
+### AIM
 
 To develop a Django Application to store and retrieve data from a Course Registration Database using ORM.
 
-DESIGN STEPS
+### DESIGN STEPS
 
 STEP 1:
 Clone the problem from GitHub
@@ -29,7 +30,8 @@ Apply the migration files of the created app to the database
 STEP 8:
 Execute Django admin using localhost and create details for 10 entries
 
-PROGRAM:
+### PROGRAM:
+
 ```
 admin.py
 from django.contrib import admin
